@@ -132,7 +132,7 @@ Accessible color design ensures your site is usable by everyone, including peopl
 
 Follow **WCAG contrast guidelines** to ensure readability. Don’t rely on color alone to convey meaning — supplement with icons, labels, and patterns.  
 
-![Placeholder: Accessibility contrast checker tool](ihttps://css-tricks.com/wp-content/uploads/2019/05/Screenshot-2019-05-21-12.22.15.png)
+![Placeholder: Accessibility contrast checker tool](https://css-tricks.com/wp-content/uploads/2019/05/Screenshot-2019-05-21-12.22.15.png)
 
 ---
 
