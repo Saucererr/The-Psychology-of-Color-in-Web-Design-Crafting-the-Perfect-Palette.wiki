@@ -10,7 +10,7 @@ Colors also shape how the public views your brand and the values you uphold. The
 
 ## Psychological Impact of Colors in Web Design
 
-In addition to being a visual component, color acts as a communication tool to express emotion, meaning, and mood. It has the power to affect consumers’ perceptions of your company, products, and services, as well as their interactions with your website. Color also impacts user attention, retention, and conversion, along with readability, usability, and accessibility. Thus, choosing the right colors for your website involves not just aesthetics, but also strategy and psychology.  
+In addition to being a visual component, color acts as a communication tool to express emotion, meaning, and mood. It has the power to affect consumers’ perceptions of your company, products, and services, as well as their interactions with your website. Color also impacts user attention, retention, and conversion, along with readability, usability, and accessibility. Thus, choosing the right colors for your website involves not just aesthetics, but also strategy and psychology. 
 
 ![Visual showing color psychology in design](https://images.unsplash.com/photo-1744103421891-73126ebdded2?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)
 
